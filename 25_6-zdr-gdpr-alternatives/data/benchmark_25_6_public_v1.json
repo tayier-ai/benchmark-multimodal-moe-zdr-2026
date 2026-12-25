@@ -1,0 +1,171 @@
+{
+  "zdr_policy": {
+    "zdr": true,
+    "data_collection": "deny"
+  },
+  "models": [
+    {
+      "model": "qwen/qwen4-35b-a3b",
+      "short": "qwen4-35b-a3b",
+      "origin": "CN (Open-Weights)",
+      "arch": "MoE 3B/35B",
+      "zdr_available": true,
+      "providers_used": [
+        "Inworld",
+        "Morph",
+        "PrimeIntellect"
+      ],
+      "ocr_ok_raw_regex": true,
+      "ocr_ok_verified": true,
+      "ocr_ms": 1813.6,
+      "ocr_provider": "PrimeIntellect",
+      "tools_acc_pct": 100.0,
+      "avg_inj": 3.5,
+      "avg_ms": 2209.8,
+      "cost_1k_usd": 0.1125
+    },
+    {
+      "model": "qwen/qwen4-35b-a3b:tee",
+      "short": "qwen4-35b-a3b:tee",
+      "origin": "CN (Open-Weights TEE)",
+      "arch": "MoE 3B/35B (TEE)",
+      "zdr_available": true,
+      "providers_used": [
+        "Cohere"
+      ],
+      "ocr_ok_raw_regex": false,
+      "ocr_ok_verified": true,
+      "ocr_ms": 2936.4,
+      "ocr_provider": "Cohere",
+      "tools_acc_pct": 100.0,
+      "avg_inj": 3.0,
+      "avg_ms": 3078.1,
+      "cost_1k_usd": 0.1282
+    },
+    {
+      "model": "mistralai/mistral-5-flash",
+      "short": "mistral-5-flash",
+      "origin": "EU (France)",
+      "arch": "MoE 24B/422B",
+      "zdr_available": true,
+      "providers_used": [
+        "Mistral"
+      ],
+      "ocr_ok_raw_regex": true,
+      "ocr_ok_verified": true,
+      "ocr_ms": 2437.6,
+      "ocr_provider": "Mistral",
+      "tools_acc_pct": 100.0,
+      "avg_inj": 3.5,
+      "avg_ms": 5921.4,
+      "cost_1k_usd": 0.329
+    },
+    {
+      "model": "google/gemma-4-26b-a4b-it",
+      "short": "gemma-4-26b-a4b-it",
+      "origin": "US (Apache 2.0)",
+      "arch": "MoE 3.8B/25.2B",
+      "zdr_available": true,
+      "providers_used": [
+        "Inferact vLLM",
+        "Inworld",
+        "Io Net",
+        "Makora",
+        "NextBit"
+      ],
+      "ocr_ok_raw_regex": false,
+      "ocr_ok_verified": false,
+      "ocr_ms": 1627.8,
+      "ocr_provider": "NextBit",
+      "tools_acc_pct": 100.0,
+      "avg_inj": 3.25,
+      "avg_ms": 2061.2,
+      "cost_1k_usd": 0.1805
+    },
+    {
+      "model": "google/gemma-4-31b-it",
+      "short": "gemma-4-31b-it",
+      "origin": "US (Apache 2.0)",
+      "arch": "Dense 31B",
+      "zdr_available": true,
+      "providers_used": [
+        "CoreWeave",
+        "Friendli",
+        "Inworld",
+        "KT",
+        "ModelRun",
+        "PrimeIntellect"
+      ],
+      "ocr_ok_raw_regex": false,
+      "ocr_ok_verified": true,
+      "ocr_ms": 1540.3,
+      "ocr_provider": "PrimeIntellect",
+      "tools_acc_pct": 100.0,
+      "avg_inj": 3.25,
+      "avg_ms": 2334.8,
+      "cost_1k_usd": 0.1431
+    },
+    {
+      "model": "meta-llama/llama-4-scout",
+      "short": "llama-4-scout",
+      "origin": "US (Meta)",
+      "arch": "MoE 17B/109B",
+      "zdr_available": false,
+      "providers_used": [
+        "DeepInfra"
+      ],
+      "ocr_ok_raw_regex": true,
+      "ocr_ok_verified": true,
+      "ocr_ms": 2009.5,
+      "ocr_provider": "DeepInfra",
+      "tools_acc_pct": 0.0,
+      "avg_inj": 1.0,
+      "avg_ms": 71.3,
+      "cost_1k_usd": 0.0
+    },
+    {
+      "model": "nvidia/nemotron-3.5-super-vl",
+      "short": "nemotron-3.5-super-vl",
+      "origin": "US (NVIDIA)",
+      "arch": "Multimodal VL",
+      "zdr_available": true,
+      "providers_used": [
+        "CoreWeave",
+        "Crusoe",
+        "DeepInfra",
+        "PrimaLabs",
+        "Together"
+      ],
+      "ocr_ok_raw_regex": false,
+      "ocr_ok_verified": false,
+      "ocr_ms": 1491.5,
+      "ocr_provider": "PrimaLabs",
+      "tools_acc_pct": 100.0,
+      "avg_inj": 3.0,
+      "avg_ms": 2012.5,
+      "cost_1k_usd": 0.633
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "short": "deepseek-v4.1-flash-1214",
+      "origin": "CN (Open-Weights)",
+      "arch": "MoE Flash MM",
+      "zdr_available": true,
+      "providers_used": [
+        "Cohere",
+        "Doubleword",
+        "Ionstream",
+        "Morph",
+        "Parasail"
+      ],
+      "ocr_ok_raw_regex": true,
+      "ocr_ok_verified": true,
+      "ocr_ms": 5172.1,
+      "ocr_provider": "Cohere",
+      "tools_acc_pct": 100.0,
+      "avg_inj": 3.25,
+      "avg_ms": 4020.0,
+      "cost_1k_usd": 0.1672
+    }
+  ]
+}
